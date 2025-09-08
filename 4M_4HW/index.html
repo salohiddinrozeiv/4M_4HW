@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Галерея с анимацией</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__container">
+        <h2>🔥 Галерея с анимацией</h2>
+        <nav class="header__nav">
+          <ul class="header__menu">
+            <li class="header__menu-link"><a href="#">Создать</a></li>
+            <li class="header__menu-link"><a href="#">О нас</a></li>
+            <li class="header__menu-link"><a href="#">Контакты</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="gallery">
+      <div class="container">
+        <div class="gallery__grid">
+          <div class="gallery__item" data-aos="zoom-in" data-aos-delay="100">
+            <img src="https://picsum.photos/600/400?random=11" alt="img1" />
+            <div class="gallery__overlay"><h3>Красивый пейзаж</h3></div>
+          </div>
+          <div class="gallery__item" data-aos="fade-up" data-aos-delay="200">
+            <img src="https://picsum.photos/600/400?random=12" alt="img2" />
+            <div class="gallery__overlay"><h3>Закат над морем</h3></div>
+          </div>
+          <div class="gallery__item" data-aos="flip-left" data-aos-delay="300">
+            <img src="https://picsum.photos/600/400?random=13" alt="img3" />
+            <div class="gallery__overlay"><h3>Горы в тумане</h3></div>
+          </div>
+          <div class="gallery__item" data-aos="fade-down" data-aos-delay="400">
+            <img src="https://picsum.photos/600/400?random=14" alt="img4" />
+            <div class="gallery__overlay"><h3>Лесная тропа</h3></div>
+          </div>
+          <div class="gallery__item" data-aos="zoom-in-up" data-aos-delay="500">
+            <img src="https://picsum.photos/600/400?random=15" alt="img5" />
+            <div class="gallery__overlay"><h3>Озеро на рассвете</h3></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./main.js"></script>
+  </body>
+</html>
